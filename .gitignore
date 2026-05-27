@@ -10,6 +10,7 @@ Training.py
 *.jpg
 *.jpeg
 *.png
+!images/*.png
 *.bmp
 *.csv
 EEEM066_KnifeHunter/
