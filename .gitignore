@@ -1,0 +1,49 @@
+# =============================================================================
+# .gitignore — Fine-Grained Knife Classification
+# =============================================================================
+
+# Training codebase (university copyright — not for redistribution)
+Training.py
+*.py
+
+# Dataset (not for redistribution per dataset licence)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.csv
+EEEM066_KnifeHunter/
+
+# Trained model checkpoints (large files)
+*.pth
+*.pt
+*.pkl
+*.h5
+Knife-*/
+
+# Training logs (contain submission watermarks)
+Logs/
+*.txt
+
+# Student report and assignment brief (not for public distribution)
+*.pdf
+*.docx
+
+# Notebook files
+*.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual environments
+venv/
+env/
+.env
